@@ -1,0 +1,30 @@
+ERROR: Disk is not found
+ERROR: Disk is not found
+ERROR: Network down
+ERROR: Disk is not found
+ERROR: Network down
+ERROR: Disk is not found
+ERROR: Network down
+ERROR: Disk is not found
+ERROR: Network down
+ERROR: Network down
+ERROR: Disk is not found      INFO: System started
+ERROR: Disk is not found
+ERROR: Network down     ERROR: Network down
+ERROR: Disk is not found      INFO: System started
+ERROR: Disk is not found
+ERROR: Network dowERROR: Network down
+ERROR: Disk is not found      INFO: System started
+ERROR: Disk is not found
+ERROR: Network dow
+ERROR: Network down
+ERROR: Disk is not found
+ERROR: Network down
+ERROR: Disk is not found
+ERROR: Network down
+ERROR: Disk is not found
+ERROR: Network down
+ERROR: Disk is not found
+ERROR: Network down
+ERROR: Disk is not found
+ERROR: Network down
